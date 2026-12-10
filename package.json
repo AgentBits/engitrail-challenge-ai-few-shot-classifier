@@ -1,0 +1,22 @@
+{
+  "name": "engitrail-challenge-ai-few-shot-classifier",
+  "version": "1.0.0",
+  "private": true,
+  "description": "EngiTrail AI challenge: few-shot-classifier.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "fake-model": "node test/support/start-fake-model.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.2",
+    "typescript": "6.0.3",
+    "vitest": "5.1.0"
+  }
+}

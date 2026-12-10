@@ -1,0 +1,18 @@
+[
+  { "text": "I've been charged for a plan I cancelled last month.", "label": "billing" },
+  { "text": "The invoice PDF won't download.", "label": "bug" },
+  { "text": "Can you send me a copy of last year's invoice?", "label": "billing" },
+  { "text": "Clicking save shows an error and nothing is saved.", "label": "bug" },
+  { "text": "I want to change my username.", "label": "account" },
+  { "text": "Please add an export to Excel.", "label": "feature_request" },
+  { "text": "My refund still hasn't arrived after two weeks.", "label": "billing" },
+  { "text": "The page crashes when I upload a large file.", "label": "bug" },
+  { "text": "How do I remove a former colleague from our account?", "label": "account" },
+  { "text": "Would you consider a calendar view?", "label": "feature_request" },
+  { "text": "The total on my invoice is higher than the price page.", "label": "billing" },
+  { "text": "Dark mode makes the charts unreadable.", "label": "bug" },
+  { "text": "I'm locked out after too many password attempts.", "label": "account" },
+  { "text": "Your office looks lovely in the photos.", "label": "other" },
+  { "text": "An Android widget would be handy.", "label": "feature_request" },
+  { "text": "We were billed in dollars instead of euros.", "label": "billing" }
+]
